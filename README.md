@@ -1,3 +1,3 @@
-# Bright-Learn-Dashboards
+# Bright-Learn Dashboards
 
  This repo contains dashboards 
